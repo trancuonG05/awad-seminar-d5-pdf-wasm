@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>D5 Seminar — PDF Merge &amp; Compress (Wasm vs Node.js)</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      body {
+        max-width: 780px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      button {
+        padding: 0.6rem 1rem;
+        margin-right: 0.5rem;
+        cursor: pointer;
+        border-radius: 6px;
+        border: 1px solid #888;
+        font-size: 0.95rem;
+      }
+      pre {
+        background: rgba(127, 127, 127, 0.12);
+        padding: 1rem;
+        border-radius: 8px;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>D5 — PDF Merge &amp; Compress: WebAssembly vs Node.js Server</h1>
+    <p>
+      Uses the exact same <code>mupdf</code> WebAssembly pipeline (<code>compress,compress-images,garbage=4,clean</code>)
+      either on the Node.js server (baseline) or in the browser before upload (change).
+    </p>
+    <div>
+      <button id="btn-server">Run Baseline (Server-side)</button>
+      <button id="btn-wasm">Run Change (Client-side Wasm)</button>
+    </div>
+    <p id="status">Ready.</p>
+    <pre id="output">{}</pre>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+

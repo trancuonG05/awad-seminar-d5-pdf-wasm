@@ -1,0 +1,193 @@
+{
+  "generatedAt": "2026-12-28T18:35:39.216Z",
+  "environment": {
+    "nodeVersion": "v24.11.0",
+    "platform": "win32 10.0.26300 (x64)",
+    "cpuModel": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "cpuCores": 8,
+    "totalMemoryGB": 15.68,
+    "browserChannel": "chrome",
+    "browserVersion": "159.0.8154.113",
+    "mupdfVersion": "1.28.6",
+    "playwrightVersion": "^1.66.1"
+  },
+  "fixtures": {
+    "fileCount": 5,
+    "pagesPerFile": 4,
+    "totalBytes": 42360660,
+    "totalMB": 40.398
+  },
+  "networkProfile": {
+    "throttled": true,
+    "downloadMbps": 50,
+    "uploadMbps": 20,
+    "latencyMs": 20
+  },
+  "runsPerMode": 1,
+  "modes": {
+    "server": {
+      "uploadMB": {
+        "n": 1,
+        "min": 40.398,
+        "median": 40.398,
+        "max": 40.398,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          40.398
+        ]
+      },
+      "endToEndMs": {
+        "n": 1,
+        "min": 19351.9,
+        "median": 19351.9,
+        "max": 19351.9,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          19351.9
+        ]
+      },
+      "wasmLoadMs": {
+        "n": 1,
+        "min": 0,
+        "median": 0,
+        "max": 0,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          0
+        ]
+      },
+      "wasmDownloadMB": {
+        "n": 1,
+        "min": 0,
+        "median": 0,
+        "max": 0,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          0
+        ]
+      },
+      "processMs": {
+        "n": 1,
+        "min": 307.28,
+        "median": 307.28,
+        "max": 307.28,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          307.28
+        ]
+      },
+      "uploadAndRoundTripMs": {
+        "n": 1,
+        "min": 19339.6,
+        "median": 19339.6,
+        "max": 19339.6,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          19339.6
+        ]
+      },
+      "outputMB": {
+        "n": 1,
+        "min": 1.03,
+        "median": 1.03,
+        "max": 1.03,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          1.03
+        ]
+      }
+    },
+    "client-wasm": {
+      "uploadMB": {
+        "n": 1,
+        "min": 1.03,
+        "median": 1.03,
+        "max": 1.03,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          1.03
+        ]
+      },
+      "endToEndMs": {
+        "n": 1,
+        "min": 2040.1,
+        "median": 2040.1,
+        "max": 2040.1,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          2040.1
+        ]
+      },
+      "wasmLoadMs": {
+        "n": 1,
+        "min": 1029,
+        "median": 1029,
+        "max": 1029,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          1029
+        ]
+      },
+      "wasmDownloadMB": {
+        "n": 1,
+        "min": 3.472,
+        "median": 3.472,
+        "max": 3.472,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          3.472
+        ]
+      },
+      "processMs": {
+        "n": 1,
+        "min": 464.2,
+        "median": 464.2,
+        "max": 464.2,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          464.2
+        ]
+      },
+      "uploadAndRoundTripMs": {
+        "n": 1,
+        "min": 546.5,
+        "median": 546.5,
+        "max": 546.5,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          546.5
+        ]
+      },
+      "outputMB": {
+        "n": 1,
+        "min": 1.03,
+        "median": 1.03,
+        "max": 1.03,
+        "spread": 0,
+        "iqr": 0,
+        "values": [
+          1.03
+        ]
+      }
+    }
+  },
+  "deltas": {
+    "uploadMBChange": -39.368,
+    "uploadReductionPct": 97.45,
+    "endToEndMsChange": -17311.8,
+    "endToEndPctChange": -89.46
+  }
+}
