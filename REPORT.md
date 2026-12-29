@@ -3,7 +3,7 @@ Repository: https://github.com/trancuonG05/awad-seminar-d5-pdf-wasm
 # D5 — Client-Side WebAssembly vs Node.js Server PDF Merge & Compression
 
 ## 1. Question
-For a fixed set of 5 image-heavy PDFs (**40.398 MB** total, `42,360,660` bytes), how do **bytes uploaded (MB)** and **end-to-end processing time (ms)** change when PDF compression and merging run client-side in WebAssembly (with Wasm bundle download cost included) instead of on a local Node.js server?
+For a fixed set of 5 image-heavy PDFs (~40.40 MB total), how do **bytes uploaded (MB)** and **end-to-end processing time (ms)** change when PDF compression/merging runs client-side in WebAssembly (with Wasm bundle download cost included) instead of on a local Node.js server?
 
 ## 2. Setup
 - **Machine:** Windows 11 (`win32 10.0.26300 x64`), `11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz` (8 logical cores), `15.68 GB` RAM.
