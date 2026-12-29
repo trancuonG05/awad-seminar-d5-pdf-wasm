@@ -13,7 +13,7 @@ Both modes run the **exact same `mupdf` WebAssembly pipeline** (`src/pipeline.js
 
 ```bash
 git clone https://github.com/trancuonG05/awad-seminar-d5-pdf-wasm.git
-cd d5-pdf-wasm
+cd awad-seminar-d5-pdf-wasm
 npm install
 npm run measure
 ```
