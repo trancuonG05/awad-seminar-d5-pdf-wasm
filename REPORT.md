@@ -64,7 +64,7 @@ Even with throttling disabled, client-side Wasm remains faster on this workload 
 2. **Emulated network & single machine:** Throttling uses Chromium CDP on localhost rather than a real WAN, packet loss, TLS handshake overhead, or cellular upload spikes; running server and browser on the same CPU also shares CPU cache/thermal headroom.
 3. **Cold-start vs cached visits:** Every run uses a fresh browser context with Brotli compression enabled. Repeat visits with HTTP caching would avoid the `3.472 MB` / `~965 ms` download cost; conversely, servers without Brotli/gzip would transmit the full `~10.06 MB` decoded bundle.
 4. **No Web Worker / peak memory profiling:** Peak browser heap/Wasm linear memory and main-thread blocking (long tasks / INP) were not measured.
-5. **Reproducibility check:** A fresh local clone (`npm install` + `npm run measure -- --runs=1`) reproduced exact payload sizes (`40.398 MB`, `1.03 MB`, `3.472 MB`), server E2E `19,115.6 ms` (inside `[19,095.4 – 19,347.4]`), and client-Wasm E2E `1,669.3 ms` (`−91.27%`).
+5. **Reproducibility check:** A temporary fresh local clone (`npm install` + `npm run measure -- --runs=1 --out-dir=...`) was smoke-tested to verify automatic fixture generation and matching payload sizes (`40.398 MB`, `1.03 MB`, `3.472 MB`); that scratch run log is not committed in `results/`.
 
 ## 7. Sources (verified on 2026-12-29)
 - `mupdf` npm package (`v1.28.6`, ESM, Artifex Software) — https://www.npmjs.com/package/mupdf (read: 2026-12-29)
