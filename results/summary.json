@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:35:39.216Z",
+  "generatedAt": "2026-12-29T08:57:30.447Z",
   "environment": {
     "nodeVersion": "v24.11.0",
     "platform": "win32 10.0.26300 (x64)",
@@ -23,162 +23,218 @@
     "uploadMbps": 20,
     "latencyMs": 20
   },
-  "runsPerMode": 1,
+  "runsPerMode": 5,
   "modes": {
     "server": {
       "uploadMB": {
-        "n": 1,
+        "n": 5,
         "min": 40.398,
         "median": 40.398,
         "max": 40.398,
         "spread": 0,
         "iqr": 0,
         "values": [
+          40.398,
+          40.398,
+          40.398,
+          40.398,
           40.398
         ]
       },
       "endToEndMs": {
-        "n": 1,
-        "min": 19351.9,
-        "median": 19351.9,
-        "max": 19351.9,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 19095.4,
+        "median": 19239.6,
+        "max": 19347.4,
+        "spread": 252,
+        "iqr": 164.6,
         "values": [
-          19351.9
+          19239.6,
+          19095.4,
+          19142.1,
+          19306.7,
+          19347.4
         ]
       },
       "wasmLoadMs": {
-        "n": 1,
+        "n": 5,
         "min": 0,
         "median": 0,
         "max": 0,
         "spread": 0,
         "iqr": 0,
         "values": [
+          0,
+          0,
+          0,
+          0,
           0
         ]
       },
       "wasmDownloadMB": {
-        "n": 1,
+        "n": 5,
         "min": 0,
         "median": 0,
         "max": 0,
         "spread": 0,
         "iqr": 0,
         "values": [
+          0,
+          0,
+          0,
+          0,
           0
         ]
       },
       "processMs": {
-        "n": 1,
-        "min": 307.28,
-        "median": 307.28,
-        "max": 307.28,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 267.81,
+        "median": 270.8,
+        "max": 358.71,
+        "spread": 90.9,
+        "iqr": 22.6,
         "values": [
-          307.28
+          358.71,
+          270.8,
+          269,
+          291.6,
+          267.81
         ]
       },
       "uploadAndRoundTripMs": {
-        "n": 1,
-        "min": 19339.6,
-        "median": 19339.6,
-        "max": 19339.6,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 19084.4,
+        "median": 19230.1,
+        "max": 19336.6,
+        "spread": 252.2,
+        "iqr": 166.1,
         "values": [
-          19339.6
+          19230.1,
+          19084.4,
+          19132.2,
+          19298.3,
+          19336.6
         ]
       },
       "outputMB": {
-        "n": 1,
+        "n": 5,
         "min": 1.03,
         "median": 1.03,
         "max": 1.03,
         "spread": 0,
         "iqr": 0,
         "values": [
+          1.03,
+          1.03,
+          1.03,
+          1.03,
           1.03
         ]
       }
     },
     "client-wasm": {
       "uploadMB": {
-        "n": 1,
+        "n": 5,
         "min": 1.03,
         "median": 1.03,
         "max": 1.03,
         "spread": 0,
         "iqr": 0,
         "values": [
+          1.03,
+          1.03,
+          1.03,
+          1.03,
           1.03
         ]
       },
       "endToEndMs": {
-        "n": 1,
-        "min": 2040.1,
-        "median": 2040.1,
-        "max": 2040.1,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 1708.6,
+        "median": 1803.4,
+        "max": 1824.2,
+        "spread": 115.6,
+        "iqr": 73.5,
         "values": [
-          2040.1
+          1803.4,
+          1734.7,
+          1824.2,
+          1708.6,
+          1808.2
         ]
       },
       "wasmLoadMs": {
-        "n": 1,
-        "min": 1029,
-        "median": 1029,
-        "max": 1029,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 894.8,
+        "median": 964.8,
+        "max": 971.5,
+        "spread": 76.7,
+        "iqr": 62.7,
         "values": [
-          1029
+          970.2,
+          907.5,
+          964.8,
+          894.8,
+          971.5
         ]
       },
       "wasmDownloadMB": {
-        "n": 1,
+        "n": 5,
         "min": 3.472,
         "median": 3.472,
         "max": 3.472,
         "spread": 0,
         "iqr": 0,
         "values": [
+          3.472,
+          3.472,
+          3.472,
+          3.472,
           3.472
         ]
       },
       "processMs": {
-        "n": 1,
-        "min": 464.2,
-        "median": 464.2,
-        "max": 464.2,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 284.7,
+        "median": 298.6,
+        "max": 326.4,
+        "spread": 41.7,
+        "iqr": 9.9,
         "values": [
-          464.2
+          298.6,
+          294.7,
+          326.4,
+          284.7,
+          304.6
         ]
       },
       "uploadAndRoundTripMs": {
-        "n": 1,
-        "min": 546.5,
-        "median": 546.5,
-        "max": 546.5,
-        "spread": 0,
-        "iqr": 0,
+        "n": 5,
+        "min": 528.8,
+        "median": 532.2,
+        "max": 534.3,
+        "spread": 5.5,
+        "iqr": 0.9,
         "values": [
-          546.5
+          534.3,
+          532.2,
+          532.8,
+          528.8,
+          531.9
         ]
       },
       "outputMB": {
-        "n": 1,
+        "n": 5,
         "min": 1.03,
         "median": 1.03,
         "max": 1.03,
         "spread": 0,
         "iqr": 0,
         "values": [
+          1.03,
+          1.03,
+          1.03,
+          1.03,
           1.03
         ]
       }
@@ -187,7 +243,7 @@
   "deltas": {
     "uploadMBChange": -39.368,
     "uploadReductionPct": 97.45,
-    "endToEndMsChange": -17311.8,
-    "endToEndPctChange": -89.46
+    "endToEndMsChange": -17436.2,
+    "endToEndPctChange": -90.63
   }
 }

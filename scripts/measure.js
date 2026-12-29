@@ -24,6 +24,8 @@ const UPLOAD_MBPS = Number(parseArg("upload-mbps", "20"));
 const DOWNLOAD_MBPS = Number(parseArg("download-mbps", "50"));
 const LATENCY_MS = Number(parseArg("latency-ms", "20"));
 const NO_THROTTLE = process.argv.includes("--no-throttle");
+const OUT_DIR_ARG = parseArg("out-dir", "");
+const ACTIVE_RESULTS_DIR = OUT_DIR_ARG ? path.resolve(ROOT_DIR, OUT_DIR_ARG) : RESULTS_DIR;
 
 function mb(bytes) {
   return Number((bytes / (1024 * 1024)).toFixed(3));
@@ -167,7 +169,7 @@ function toCsv(runs) {
 
 async function main() {
   const manifest = ensureFixtures();
-  fs.mkdirSync(RESULTS_DIR, { recursive: true });
+  fs.mkdirSync(ACTIVE_RESULTS_DIR, { recursive: true });
 
   const server = createServer();
   await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -271,9 +273,9 @@ async function main() {
     },
   };
 
-  fs.writeFileSync(path.join(RESULTS_DIR, "raw-runs.json"), JSON.stringify(allRuns, null, 2));
-  fs.writeFileSync(path.join(RESULTS_DIR, "summary.json"), JSON.stringify(summary, null, 2));
-  fs.writeFileSync(path.join(RESULTS_DIR, "raw-runs.csv"), toCsv(allRuns));
+  fs.writeFileSync(path.join(ACTIVE_RESULTS_DIR, "raw-runs.json"), JSON.stringify(allRuns, null, 2));
+  fs.writeFileSync(path.join(ACTIVE_RESULTS_DIR, "summary.json"), JSON.stringify(summary, null, 2));
+  fs.writeFileSync(path.join(ACTIVE_RESULTS_DIR, "raw-runs.csv"), toCsv(allRuns));
 
   console.log("\n=== Summary (Median [Min - Max]) ===");
   const s = summary.modes.server;
@@ -283,7 +285,7 @@ async function main() {
   console.log(`Client-Wasm DL (MB)    : ${w.wasmDownloadMB.median} [${w.wasmDownloadMB.min} - ${w.wasmDownloadMB.max}]`);
   console.log(`Server E2E (ms)        : ${s.endToEndMs.median} [${s.endToEndMs.min} - ${s.endToEndMs.max}]`);
   console.log(`Client-Wasm E2E (ms)   : ${w.endToEndMs.median} [${w.endToEndMs.min} - ${w.endToEndMs.max}] (${summary.deltas.endToEndPctChange}% change)`);
-  console.log(`\nSaved raw logs to ${RESULTS_DIR}`);
+  console.log(`\nSaved raw logs to ${ACTIVE_RESULTS_DIR}`);
 }
 
 main().catch((err) => {
